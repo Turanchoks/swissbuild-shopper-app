@@ -9,7 +9,10 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.remneys.swissbuildtest",
-      "buildNumber": "100"
+      "buildNumber": "100",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.remneys.swissbuildtest",
